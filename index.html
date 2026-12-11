@@ -1,111 +1,521 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portifolio</title>
-    <link rel="stylesheet" href="p2.css">
-    <script src="https://kit.fontawesome.com/0539a04c2e.js" crossorigin="anonymous"></script>
-
-    
-    
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nandhu Vasudevan — Software Developer</title>
+  <meta
+    name="description"
+    content="Portfolio of Nandhu Vasudevan — B.Tech CS graduate, Fullstack Developer, Web Designer, and Game Developer crafting clean code and thoughtful digital experiences."
+  />
+  <meta name="theme-color" content="#050507" />
+  <meta property="og:title" content="Nandhu Vasudevan — Software Developer" />
+  <meta
+    property="og:description"
+    content="Fullstack Developer, Web Designer, and Game Developer building web applications with clean code and thoughtful design."
+  />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="./imgs/2.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Lavishly+Yours&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="p2.css" />
 </head>
 <body>
-
-    <video autoplay muted loop playsinline class="bg-video">
-        <source src="./videos/5K Shooting Stars.mp4" type="video/mp4" />
+  <!-- Ambient Background Video + Fallback Poster -->
+  <div class="bg-layer" aria-hidden="true">
+    <video
+      autoplay
+      muted
+      loop
+      playsinline
+      poster="./imgs/pexels-apasaric-1694000.jpg"
+      class="bg-video"
+    >
+      <source src="./videos/5K Shooting Stars.mp4" type="video/mp4" />
     </video>
+    <div class="bg-vignette"></div>
+  </div>
 
+  <!-- Non-blocking ambient spotlight -->
+  <div class="lit" aria-hidden="true"></div>
 
-    <nav class="na">
-        <button class="hom" onclick="location.href='#home'">Home</button>
-        <button class="hom" onclick="location.href='#about'">About</button>
-        <button class="hom">Works</button>
-        <button class="hom1" >Contact</button>
+  <!-- Floating Glassmorphic Navigation -->
+  <header class="nav-wrap">
+    <nav class="na" aria-label="Primary navigation">
+      <a href="#home" class="nav-brand" aria-label="Nandhu Vasudevan Home">
+        <span class="brand-script">Nandhu</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+        aria-label="Toggle navigation menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="nav-menu">
+        <a href="#home" class="hom active" data-section="home">Home</a>
+        <a href="#about" class="hom" data-section="about">About</a>
+        <a href="#works" class="hom" data-section="works">Works</a>
+        <a href="#contact" class="hom1" data-section="contact">Contact</a>
+      </div>
     </nav>
+  </header>
 
-    <div class="lit">
-    </div>
-    <section style="position: absolute; top: 0; left: 0;" id="home"></section>
-    <div class="main1" >
-        <div class="profname">
-            <div class="prof">
-                <img src="./imgs/2.png" alt="">
-            
-            </div>
-        <h2 class="myname">
-            Nandhu Vasudevan
-        </h2></div>
+  <main>
+    <!-- HERO SECTION -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-top-row">
+            <a href="#about" class="profname" aria-label="Nandhu Vasudevan — jump to About">
+              <div class="prof">
+                <img src="./imgs/2.png" alt="Portrait of Nandhu Vasudevan" />
+              </div>
+              <span class="myname">Nandhu Vasudevan</span>
+            </a>
 
-        <h2 class="head2">
-            Software Developer
-        </h2>
+            <span class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              Open to Opportunities
+            </span>
+          </div>
 
-        <h3 class="head3">
-            Hello, I’m Nandhu, a developer who loves creating things that live on the internet.
-            I build web applications with clean code and thoughtful design.
-        </h3>
-        <div class="shelcontain">
-            <div class="shelf">
-                <div class="box"><i class="fa-brands fa-js"></i></div>
-                <div class="box"><i class="fa-brands fa-html5"></i></div>
-                <div class="box"><i class="fa-brands fa-css"></i></div>
-                <div class="box"><i class="fa-brands fa-java"></i></div>
-                <div class="box"><i class="fa-brands fa-python"></i></div>
-                <div class="box"><i class="fa-brands fa-c"></i></div>
-                <div class="box"><i class="fa-solid fa-database"></i></div>
-                <div class="box"><i class="fa-brands fa-unity"></i></div>
-                <div class="box"><i class="fa-brands fa-github"></i></div>
-            </div>
+          <h1 class="head2">Software Developer</h1>
 
-            <a href="#about" class="links" >More</a>
+          <p class="role-line">
+            <span>Fullstack Developer</span>
+            <span class="sep" aria-hidden="true">/</span>
+            <span>Web Designer</span>
+            <span class="sep" aria-hidden="true">/</span>
+            <span>Game Dev</span>
+          </p>
+
+          <p class="head3">
+            Hello, I’m Nandhu — a developer who loves creating things that live on the internet.
+            I build web applications, interactive interfaces, and games with clean code and thoughtful design.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#works" class="btn btn-primary">
+              <span>Explore Works</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#about" class="btn btn-ghost">More About Me</a>
+          </div>
         </div>
 
-        
-    </div>
-        
-        <hr class="line" >
-    <section style="position: relative; left: 0;" id="about"></section>
-    <div class="main2" > 
-        <div>
-        <h3 class="head4">About Me</h3>
-        <h2 class="head3" style="width: 750px; line-height: 30px;"> Hey there,
-            <br>
-             I'm a Btech graduate (CS). I love Programming and making stuff. <br>
-           | Fullstack Developer / Web Designer / Game Dev |  </h2>
-        <h2 class="head3" style="width: 700px;">| Python, C, Java, React, HTML, CSS, JavaScript, SQL, MongoDB, Flutter, Flask, |</h2>
-            
-        <!-- <div class="lvid">
+        <!-- Signature 3D Perspective Tech Shelf -->
+        <div class="hero-visual">
+          <div class="shelcontain" aria-label="Core technologies 3D showcase">
+            <div class="shelf" id="tech-shelf">
+              <div class="box" data-tech="JavaScript" tabindex="0">
+                <svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" aria-hidden="true">
+                  <path d="M3 3h18v18H3V3zm13.71 14.37c.35.58.81 1 1.62 1 .68 0 1.12-.34 1.12-.81 0-.56-.45-.76-1.2-1.09l-.41-.18c-1.19-.5-1.98-1.14-1.98-2.48 0-1.23.94-2.17 2.41-2.17 1.05 0 1.8.36 2.34 1.32l-1.28.82c-.28-.5-.58-.7-1.06-.7-.48 0-.79.3-.79.7 0 .49.31.69 1.02 1l.41.18c1.4.6 2.19 1.21 2.19 2.58 0 1.48-1.16 2.29-2.72 2.29-1.52 0-2.51-.73-2.99-1.68l1.32-.78zm-5.41.13c.26.46.49.85 1.06.85.54 0 .88-.21.88-1.04v-5.61h1.65v5.63c0 1.71-1 2.49-2.47 2.49-1.32 0-2.09-.68-2.48-1.51l1.36-.81z" />
+                </svg>
+                <span class="box-label">JavaScript</span>
+              </div>
 
-            <video autoplay muted loop playsinline class="hovid">
-                <source src="./videos/2.mp4" type="video/mp4" />
-            </video>
+              <div class="box" data-tech="HTML5" tabindex="0">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M4 3l1.45 16.25L12 21l6.55-1.75L20 3H4zm12.88 5.29H9.12l.18 2.04h7.4l-.56 6.23L12 17.7l-4.14-1.14-.28-3.16h2.01l.14 1.61 2.27.61 2.27-.61.24-2.64H7.45l-.55-6.11h10.17l-.19 2.03z" />
+                </svg>
+                <span class="box-label">HTML5</span>
+              </div>
 
-        </div> -->
-    
-    </div>
-        <div>
-            <div class="sobox1">
-                <button type="button" title="Instagram" class="sobtn a"><i class="fa-brands fa-instagram" style="color: #ffffff;"></i> </button>
-                <button class="sobtn b"><i class="fa-brands fa-linkedin" style="color: #ffffff;"></i></button>
-                <button class="sobtn c"><i class="fa-brands fa-github" style="color: #ffffff;"></i></button>
-            
-            </div> 
-            <div class="sobox2">
-                <button class="sobtn e"><i class="fa-brands fa-square-x-twitter" style="color: #ffffff;"></i></button>
-                <button class="sobtn f"><i class="fa-brands fa-discord" style="color: #ffffff;"></i></button>
-                <button class="sobtn h"><i class="fa-solid fa-envelope" style="color: #ffffff;"></i></button>
-                
+              <div class="box" data-tech="CSS3" tabindex="0">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M4 3l1.45 16.25L12 21l6.55-1.75L20 3H4zm12.66 5.29l-.42 4.67-.37 4.14L12 18.2l-3.87-1.1-.25-2.85h1.98l.13 1.47 2.01.57 2.01-.57.22-2.36H8.26l-.18-1.95h6.33l.18-1.98H7.9l-.18-1.99h8.94v.85z" />
+                </svg>
+                <span class="box-label">CSS3</span>
+              </div>
+
+              <div class="box" data-tech="Java" tabindex="0">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M8 17c0 1.66 2.24 3 5 3s5-1.34 5-3v-5H8v5z" stroke-linejoin="round" />
+                  <path d="M18 13h1.5a2 2 0 0 1 0 4H18" stroke-linecap="round" />
+                  <path d="M11 4c1 1.5-1.5 2.5 0 4M15 4c1 1.5-1.5 2.5 0 4" stroke-linecap="round" />
+                  <path d="M6 21h13" stroke-linecap="round" />
+                </svg>
+                <span class="box-label">Java</span>
+              </div>
+
+              <div class="box" data-tech="Python" tabindex="0">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M11.9 2C8.6 2 8.8 3.4 8.8 3.4v1.5h3.2v.5H7.5S5 5.1 5 8.5s2.2 3.3 2.2 3.3h1.3v-1.6s-.1-2.2 2.2-2.2h3.7s2.1 0 2.1-2V3.7S16.8 2 11.9 2zm-1.7 1.2a.65.65 0 1 1 0 1.3.65.65 0 0 1 0-1.3z" />
+                  <path d="M12.1 22c3.3 0 3.1-1.4 3.1-1.4v-1.5H12v-.5h4.5s2.5.3 2.5-3.1-2.2-3.3-2.2-3.3h-1.3v1.6s.1 2.2-2.2 2.2H9.6s-2.1 0-2.1 2v2.3s-.3 1.7 4.6 1.7zm1.7-1.2a.65.65 0 1 1 0-1.3.65.65 0 0 1 0 1.3z" />
+                </svg>
+                <span class="box-label">Python</span>
+              </div>
+
+              <div class="box" data-tech="C" tabindex="0">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M16.5 8.2A5.5 5.5 0 1 0 16.5 15.8" stroke-linecap="round" />
+                  <polygon points="12,2 20.66,7 20.66,17 12,22 3.34,17 3.34,7" stroke-width="1.4" opacity="0.55" />
+                </svg>
+                <span class="box-label">C</span>
+              </div>
+
+              <div class="box" data-tech="SQL & MongoDB" tabindex="0">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <ellipse cx="12" cy="6" rx="7" ry="3" />
+                  <path d="M5 6v6c0 1.66 3.13 3 7 3s7-1.34 7-3V6" />
+                  <path d="M5 12v6c0 1.66 3.13 3 7 3s7-1.34 7-3v-6" />
+                </svg>
+                <span class="box-label">Databases</span>
+              </div>
+
+              <div class="box" data-tech="Unity" tabindex="0">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                  <path d="M12 2.5L20 7v10l-8 4.5L4 17V7l8-4.5z" stroke-linejoin="round" />
+                  <path d="M12 12l8-5M12 12L4 7M12 12v9.5" stroke-linejoin="round" />
+                </svg>
+                <span class="box-label">Unity</span>
+              </div>
+
+              <div class="box" data-tech="GitHub" tabindex="0">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.48 2 2 6.59 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.35 1.12 2.92.86.09-.66.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.81 0 .27.18.59.69.49A10.25 10.25 0 0 0 22 12.25C22 6.59 17.52 2 12 2z" />
+                </svg>
+                <span class="box-label">GitHub</span>
+              </div>
             </div>
+            <p class="shelf-caption">Hover or tap a cube to inspect stack</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="line" />
+
+    <!-- ABOUT & TECH STACK SECTION -->
+    <section id="about" class="section">
+      <div class="container main2">
+        <div class="about-grid">
+          <div class="about-bio reveal">
+            <span class="section-eyebrow">01 / Profile</span>
+            <h2 class="head4">About Me</h2>
+            <p class="about-lead">
+              Hey there — I’m a B.Tech graduate in Computer Science who loves programming and building things from scratch.
+            </p>
+            <p class="about-copy">
+              Whether it’s architecting fullstack web applications, crafting clean responsive interfaces, or prototyping interactive worlds in Unity, I enjoy turning ideas into reliable, well-designed software.
+            </p>
+
+            <div class="disciplines">
+              <article class="discipline-card">
+                <h3>Fullstack Development</h3>
+                <p>End-to-end web apps with React, Flask, REST APIs, SQL, and MongoDB.</p>
+              </article>
+              <article class="discipline-card">
+                <h3>Web &amp; App Design</h3>
+                <p>Responsive layouts, micro-interactions, and cross-platform UI with CSS &amp; Flutter.</p>
+              </article>
+              <article class="discipline-card">
+                <h3>Game Development</h3>
+                <p>Interactive gameplay mechanics, 3D scenes, and logic powered by Unity &amp; C.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="skills-panel glass-card reveal">
+            <span class="section-eyebrow">Toolkit</span>
+            <h3 class="panel-title">Technologies &amp; Languages</h3>
+
+            <div class="skill-group">
+              <h4>Languages</h4>
+              <div class="chip-list">
+                <span class="chip">Python</span>
+                <span class="chip">C</span>
+                <span class="chip">Java</span>
+                <span class="chip">JavaScript</span>
+              </div>
+            </div>
+
+            <div class="skill-group">
+              <h4>Web &amp; Mobile</h4>
+              <div class="chip-list">
+                <span class="chip">HTML5</span>
+                <span class="chip">CSS3</span>
+                <span class="chip">React</span>
+                <span class="chip">Flask</span>
+                <span class="chip">Flutter</span>
+              </div>
+            </div>
+
+            <div class="skill-group">
+              <h4>Data, Engines &amp; Workflow</h4>
+              <div class="chip-list">
+                <span class="chip">SQL</span>
+                <span class="chip">MongoDB</span>
+                <span class="chip">Unity</span>
+                <span class="chip">Git &amp; GitHub</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="line" />
+
+    <!-- WORKS / PROJECTS SECTION -->
+    <section id="works" class="section">
+      <div class="container">
+        <div class="works-header reveal">
+          <div>
+            <span class="section-eyebrow">02 / Selected Focus</span>
+            <h2 class="head4">Works &amp; Builds</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-btn" data-filter="fullstack" role="tab" aria-selected="false">Fullstack</button>
+            <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web &amp; Mobile</button>
+            <button type="button" class="filter-btn" data-filter="gamedev" role="tab" aria-selected="false">Game Dev</button>
+          </div>
         </div>
 
-        
+        <div class="works-grid">
+          <article class="work-card glass-card reveal" data-category="fullstack">
+            <div class="work-meta">
+              <span class="work-tag">Fullstack</span>
+              <span class="work-year">Python · Flask · MongoDB</span>
+            </div>
+            <h3>Fullstack Web Applications</h3>
+            <p>
+              Server-rendered and API-backed web applications built with Python, Flask, and MongoDB/SQL databases, focused on clean architecture and reliable data flow.
+            </p>
+            <div class="work-footer">
+              <div class="mini-tags">
+                <span>React</span>
+                <span>Flask</span>
+                <span>SQL</span>
+              </div>
+              <a
+                href="https://github.com/Nandhu-mv?tab=repositories"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="work-link"
+              >
+                GitHub ↗
+              </a>
+            </div>
+          </article>
 
-        <hr class="line">
+          <article class="work-card glass-card reveal" data-category="web">
+            <div class="work-meta">
+              <span class="work-tag">Web &amp; Mobile</span>
+              <span class="work-year">React · Flutter · CSS3</span>
+            </div>
+            <h3>Interactive UI &amp; Cross-Platform Apps</h3>
+            <p>
+              Responsive web interfaces and Flutter mobile experiences blending atmospheric glassmorphic styling with smooth CSS and JavaScript interactions.
+            </p>
+            <div class="work-footer">
+              <div class="mini-tags">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>Flutter</span>
+              </div>
+              <a
+                href="https://github.com/Nandhu-mv"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="work-link"
+              >
+                GitHub ↗
+              </a>
+            </div>
+          </article>
+
+          <article class="work-card glass-card reveal" data-category="gamedev">
+            <div class="work-meta">
+              <span class="work-tag">Game Dev</span>
+              <span class="work-year">Unity · C / Java</span>
+            </div>
+            <h3>Unity Interactive Prototypes</h3>
+            <p>
+              Real-time game prototypes and interactive 3D experiments combining spatial design, physics mechanics, and structured object-oriented programming.
+            </p>
+            <div class="work-footer">
+              <div class="mini-tags">
+                <span>Unity</span>
+                <span>C</span>
+                <span>Java</span>
+              </div>
+              <a
+                href="https://github.com/Nandhu-mv"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="work-link"
+              >
+                GitHub ↗
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <hr class="line" />
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <span class="section-eyebrow">03 / Connect</span>
+            <h2 class="head4">Let’s Build Something</h2>
+            <p class="about-copy">
+              Have a project idea, collaboration, or developer role in mind? Reach out directly via email or connect through any of my profiles.
+            </p>
+
+            <div class="email-box glass-card">
+              <div>
+                <span class="email-label">Direct Email</span>
+                <a href="mailto:nandhumv145@gmail.com" class="email-value">nandhumv145@gmail.com</a>
+              </div>
+              <button type="button" class="btn btn-ghost copy-btn" id="copy-email" data-email="nandhumv145@gmail.com">
+                Copy
+              </button>
+            </div>
+
+            <div class="social-grid" aria-label="Social links">
+              <a
+                href="https://github.com/Nandhu-mv"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="sobtn"
+                title="GitHub"
+                aria-label="GitHub"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.48 2 2 6.59 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.35 1.12 2.92.86.09-.66.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.81 0 .27.18.59.69.49A10.25 10.25 0 0 0 22 12.25C22 6.59 17.52 2 12 2z" />
+                </svg>
+                <span>GitHub</span>
+              </a>
+
+              <a
+                href="mailto:nandhumv145@gmail.com"
+                class="sobtn"
+                title="Email"
+                aria-label="Send email"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <path d="M3 7l9 6 9-6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>Email</span>
+              </a>
+
+              <a
+                href="#contact-form"
+                class="sobtn"
+                title="LinkedIn (Add URL)"
+                aria-label="LinkedIn"
+                data-social="LinkedIn"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+
+              <a
+                href="#contact-form"
+                class="sobtn"
+                title="Instagram (Add URL)"
+                aria-label="Instagram"
+                data-social="Instagram"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                </svg>
+                <span>Instagram</span>
+              </a>
+
+              <a
+                href="#contact-form"
+                class="sobtn"
+                title="X / Twitter (Add URL)"
+                aria-label="X"
+                data-social="X"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                </svg>
+                <span>X / Twitter</span>
+              </a>
+
+              <a
+                href="#contact-form"
+                class="sobtn"
+                title="Discord (Add Handle)"
+                aria-label="Discord"
+                data-social="Discord"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19.27 5.33C17.94 4.71 16.5 4.26 15 4a.09.09 0 0 0-.07.03c-.18.33-.39.76-.53 1.09a16.09 16.09 0 0 0-4.8 0c-.14-.34-.35-.76-.54-1.09-.01-.02-.04-.03-.07-.03-1.5.26-2.93.71-4.27 1.33-.01 0-.02.01-.03.02-2.72 4.07-3.47 8.03-3.1 11.95 0 .02.01.04.03.05 1.8 1.32 3.53 2.12 5.24 2.65.03.01.06 0 .07-.02.4-.55.76-1.13 1.07-1.74.02-.04 0-.08-.04-.09-.57-.22-1.11-.48-1.64-.78-.04-.02-.04-.08-.01-.11.11-.08.22-.17.33-.25.02-.02.05-.02.07-.01 3.44 1.57 7.15 1.57 10.55 0 .02-.01.05-.01.07.01.11.09.22.17.33.26.04.03.04.09-.01.11-.52.31-1.07.56-1.64.78-.04.01-.05.06-.04.09.32.61.68 1.19 1.07 1.74.03.02.06.03.09.02 1.72-.53 3.45-1.33 5.25-2.65.02-.01.03-.03.03-.05.44-4.53-.73-8.46-3.1-11.95-.01-.01-.02-.02-.04-.02zM8.52 14.91c-1.03 0-1.89-.95-1.89-2.12s.84-2.12 1.89-2.12c1.06 0 1.9.96 1.89 2.12 0 1.17-.84 2.12-1.89 2.12zm6.97 0c-1.03 0-1.89-.95-1.89-2.12s.84-2.12 1.89-2.12c1.06 0 1.9.96 1.89 2.12 0 1.17-.83 2.12-1.89 2.12z" />
+                </svg>
+                <span>Discord</span>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form glass-card reveal" id="contact-form">
+            <h3 class="panel-title">Send a Quick Note</h3>
+            <div class="field">
+              <label for="sender-name">Your Name</label>
+              <input type="text" id="sender-name" name="name" placeholder="Alex Mercer" required />
+            </div>
+            <div class="field">
+              <label for="sender-email">Your Email</label>
+              <input type="email" id="sender-email" name="email" placeholder="alex@example.com" required />
+            </div>
+            <div class="field">
+              <label for="sender-message">Message</label>
+              <textarea
+                id="sender-message"
+                name="message"
+                rows="4"
+                placeholder="Tell me about your project or opportunity..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Compose Email Draft</button>
+            <p class="form-note" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        <span class="footer-script">Nandhu Vasudevan</span>
+        <span class="footer-copy">· Built with clean code &amp; starlight</span>
+      </p>
+      <a href="#home" class="back-top">Back to top ↑</a>
     </div>
-  
+  </footer>
 
-<script src="p3.js" ></script>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="p3.js"></script>
 </body>
 </html>
